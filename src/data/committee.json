@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Giorgos Gaganis",
+    "title": "Senior Java Developer @ Trading.com",
+    "photo": "/images/committee/giorgos-gaganis.jpg",
+    "bio": "<p>Giorgos has 20+ years of software development experience across a diverse range of industries, including e-banking, trading, financial risk management, e-commerce, the public sector and mobile development. He is currently a Senior Java Developer at <a href=\"http://trading.com/\">trading.com</a>, where he works on the platform’s Java backend systems.</p>\n<p>He is passionate about growing and transforming high-performance development teams by introducing and applying software craftsmanship principles. He is also interested in the professional growth of developers and in the local developer community, having been a co-organiser of the Thessaloniki Not-Only Java Meetup Group.</p>"
+  },
+  {
+    "name": "Argiris Georgiadis",
+    "title": "Software Engineer",
+    "photo": "/images/committee/argiris-georgiadis.jpg",
+    "bio": "<p>Argy is a senior software engineer with over 8 years of experience, currently working at a US-based startup that’s transforming the restaurant reservation space. He is passionate about clean code, scalable systems, and robust architecture, and has a strong interest in DevOps practices. A regular conference attendee and a dedicated Linux enthusiast.</p>"
+  },
+  {
+    "name": "Giorgos Kalfopoulos",
+    "title": "Chief of Engineering Evolution @ Superbo",
+    "photo": "/images/committee/giorgos-kalfopoulos.jpg",
+    "bio": "<p>Started some 20+ years ago as a Java Software Developer and later evolved to Architect (technical, solution, cloud, enterprise, and potentially a few more variations along the way, some of which are even certified).  Currently attempting to pass on the knowledge to the following generations as Head of Engineering. Perhaps above all though, a  community junkie (following JHUG, GreeceJS, Angular Athens, DDD Greece, and a few more) and a proud organizer of Ministry of Testing Athens, the largest QA community in Greece.</p>"
+  },
+  {
+    "name": "Nektarios Konstantinidis",
+    "title": "Lead Software Engineer",
+    "photo": "/images/committee/nektarios-konstantinidis.jpg",
+    "bio": "<p> I’m a London-based software engineer with over 20 years of experience, currently leading the Frontend Team at Turner &amp; Townsend. We build web applications used by major companies in the construction industry – serving thousands of users across large enterprises. My focus is on delivering accessible, scalable, and high-performing user interfaces that offer great user experiences.</p>\n<p>Throughout my career, I’ve worked across the full stack, contributing to backend systems using PHP, Node.js, and databases like MySQL and MongoDB. I also have solid experience with Docker, Kubernetes, and CI/CD pipelines, supporting smooth and reliable development workflows. I’m passionate about frontend craftsmanship, continuous learning, and team collaboration, and I stay engaged with the tech community through events, courses, and industry involvement.</p>"
+  },
+  {
+    "name": "Vissarion Kourtesas",
+    "title": "Software and Cloud Architect @ PRODYNA",
+    "photo": "/images/committee/vissarion-kourtesas.jpg",
+    "bio": "<p>Vissarion is a seasoned Software and Cloud Architect with over a decade of experience designing and implementing scalable, resilient cloud solutions. Blending deep expertise in backend development, cloud architecture, and DevOps, he specializes in building high-performance systems that drive operational efficiency and long-term reliability. Vissarion is known for his ability to bridge the gap between development and operations—streamlining workflows, enhancing scalability, and accelerating digital transformation initiatives. With a strategic mindset and a hands-on approach, he consistently delivers innovative, business-aligned solutions that help organizations stay ahead in a rapidly evolving tech landscape.</p>"
+  },
+  {
+    "name": "Stratos Kourtzanidis",
+    "title": "Distinguished Senior Software Engineer",
+    "photo": "/images/committee/stratos-kourtzanidis.jpg",
+    "bio": "<p>Stratos Kourtzanidis is a distinguished senior software engineer with expertise in .NET development and AI. As a technology expert and community leader, he has been awarded the Microsoft Most Valuable Professional Award (2018-2020) and also serves as a Microsoft Certified Trainer for Azure &amp; AI . Stratos holds multiple professional certifications and is a published author, showcasing his extensive knowledge.</p>\n<p>A true advocate for collaboration, Stratos is the founder and organizer of the Thessaloniki .NET Meetup, a thriving community of developers.</p>"
+  },
+  {
+    "name": "Chrysovalantis Koutsoumpos",
+    "title": "Chief Technology Officer",
+    "photo": "/images/committee/chrysovalantis-koutsoumpos.jpg",
+    "bio": "<p>Valantis (Val) is an experienced engineering leader. An occasional speaker, he enjoys sharing knowledge and connecting with the community. Always curious and driven to learn, Val stays up to date with the latest trends and is passionate about solving challenges with creative solutions.</p>"
+  },
+  {
+    "name": "Patroklos Papapetrou",
+    "title": "Software Engineer",
+    "photo": "/images/committee/patroklos-papapetrou.jpg",
+    "bio": "<p>Patroklos (Pat) has been a software engineer for more than 25 years – he’s passionate about code quality and system perfection and keeping things simple. He’s a book author and occasional speaker, he was the founder of the Java Meetup in Thessaloniki, and the main organizer of Voxxed Thessaloniki and Devoxx Greece since 2016. </p>"
+  },
+  {
+    "name": "Anastasios Theodosiou",
+    "title": "Software Engineer @ ARHS Development Hellas",
+    "photo": "/images/committee/anastasios-theodosiou.jpg",
+    "bio": "<p>Tasos is a Senior Frontend Engineer with over 8 years of experience, currently working at ARHS Developments Hellas, designing and building modern web applications. With a strong foundation in software engineering and specialization in Angular and the MEAN stack, he has contributed to the development of complex, large-scale systems across the public and private sectors. Over the past two years, he has been working in the banking sector, helping redesign and modernize enterprise-grade platforms. His work focuses on scalable architectures, performance optimization, and bridging frontend with backend technologies. He is passionate about clean code, developer experience, and exploring how AI can enhance both frontend and backend development. He actively shares knowledge through writing and open-source contributions.</p>"
+  },
+  {
+    "name": "George Tzinos",
+    "title": "Software Engineer",
+    "photo": "/images/committee/george-tzinos.jpg",
+    "bio": "<p>George Tzinos is a software engineer with over 7 years of expertise. He currently holds the Senior Director of Engineering position at InstaShop, where he is actively involved in coding and leading teams. George is passionate about building useful tools, networking, and sharing knowledge, which motivates his frequent participation in industry events.</p>"
+  }
+]

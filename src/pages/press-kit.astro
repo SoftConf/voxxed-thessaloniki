@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import data from '../data/press-kit.json';
+import { url } from '../lib.js';
+---
+<Base title="Press Kit" description={data.text}>
+  <section class="section">
+    <div class="container split">
+      <img class="split-photo" src={url(data.photo)} alt="" />
+      <div>
+        <SectionTitle caption="Useful info" title={data.title} level="h1" />
+        <p>{data.text}</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href={data.href} target="_blank" rel="noopener">{data.cta}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

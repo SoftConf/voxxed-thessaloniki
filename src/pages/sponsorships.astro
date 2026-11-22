@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import data from '../data/sponsorships.json';
+import { url } from '../lib.js';
+---
+<Base title={data.title} current="Sponsors" description="Sponsor Voxxed Days Thessaloniki: packages, booths and how to get involved.">
+  <section class="section">
+    <div class="container">
+      <SectionTitle title={data.title} level="h1" />
+      <div class="prose">
+        {data.paragraphs.map((p) => <Fragment set:html={p} />)}
+      </div>
+      <ul class="gallery">
+        {data.gallery.map((p) => <li><img src={url(p)} alt="" loading="lazy" /></li>)}
+      </ul>
+    </div>
+  </section>
+  <section class="section section-grey">
+    <div class="container">
+      {data.more.map((m) => <div class="callout prose" set:html={m} />)}
+    </div>
+  </section>
+</Base>

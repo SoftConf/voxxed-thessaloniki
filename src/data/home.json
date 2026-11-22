@@ -1,0 +1,459 @@
+{
+  "about": {
+    "title": "Voxxed Days Thessaloniki 2026",
+    "headline": "INSPIRE. HAVE FUN. REPEAT.",
+    "paragraphs": [
+      "Voxxed Days Thessaloniki 2026 returns this November to our home at the “Ioannis Vellidis” Convention Center — and this year is extra special as we celebrate 10 years of community, technology, and unforgettable moments together.",
+      "Over the past decade, Voxxed Days Thessaloniki has grown into one of the most vibrant developer gatherings in the region. In our previous edition alone, more than 700 attendees joined us to connect, exchange ideas, and experience world-class technical content.",
+      "For ten years, Voxxed Days Thessaloniki has brought passionate developers, architects, engineers, and tech leaders together in an atmosphere full of energy, inspiration, and innovation. It is the perfect place to network, hack, learn, and celebrate the technologies shaping our future.",
+      "Join us once again for a milestone edition packed with cutting-edge talks, deep technical dives, emerging trends, modern frameworks, and the latest programming languages — all while celebrating a decade of an amazing community journey."
+    ],
+    "photo": "/images/about.jpg"
+  },
+  "tracks": [
+    {
+      "name": "Java Language",
+      "text": "Java Language, Java SE, JDK, performance tuning, modularity, etc…",
+      "image": "/images/tracks/java-language.jpg",
+      "showName": false
+    },
+    {
+      "name": "Cloud, Containers & Infrastructure",
+      "text": "Cloud, Terraform, Ansible, Kubernetes, Docker, Istio, PaaS and serverless",
+      "image": "/images/tracks/cloud-containers-infrastructure.jpg",
+      "showName": false
+    },
+    {
+      "name": "Data & AI",
+      "text": "Big Data, Fast Data, NoSQL, Machine learning, Deep Learning, Neural Networks, TensorFlow, etc",
+      "image": "/images/tracks/data-ai.jpg",
+      "showName": false
+    },
+    {
+      "name": "Modern Web",
+      "text": "Web frameworks, performance and accessibility, languages and tooling to build modern browser apps",
+      "image": "/images/tracks/modern-web.jpg",
+      "showName": false
+    },
+    {
+      "name": "Mind the Geek",
+      "text": "Developer candy: stuff we want to know about but don’t (generally) do at work – robotics, biological computing, cybernetics, AI, new toys & tomorrows world",
+      "image": "/images/tracks/mind-the-geek.jpg",
+      "showName": false
+    },
+    {
+      "name": "Programming Languages",
+      "text": "Other languages running on the JVM, functional, mobile and emerging languages. The tools, libraries and best practices",
+      "image": "/images/tracks/programming-languages.jpg",
+      "showName": false
+    },
+    {
+      "name": "Architecture",
+      "text": "How-to’s, tools and techniques for developers to drive great architectures. Share your in-the-trenches experiences informing us what works and what doesn’t.",
+      "image": "/images/tracks/architecture.jpg",
+      "showName": false
+    },
+    {
+      "name": "Methodology & Culture",
+      "text": "Personal development, leadership, working practices, mental health, diversity, inclusion and developer culture",
+      "image": "/images/tracks/methodology-culture.jpg",
+      "showName": false
+    },
+    {
+      "name": "Security",
+      "text": "Encryption, defensive practices, tools and technologies to be secure, security testing etc.",
+      "image": "/images/tracks/security.jpg",
+      "showName": false
+    },
+    {
+      "name": "Build and Deploy",
+      "text": "Modern operational concerns, including build pipelines, orchestration, observability, monitoring, resilience, and compliance, as the software world embraces DevOps and cloud delivery.",
+      "image": "/images/tracks/build-and-deploy.jpg",
+      "showName": true
+    }
+  ],
+  "sessions": [
+    {
+      "name": "Keynotes",
+      "text": "Inspiring and thought provoking, keynotes are delivered by respected industry leaders at the opening and closing each conference day."
+    },
+    {
+      "name": "Conference",
+      "text": "40 minute sessions on a range of different technologies, practices and methodologies"
+    },
+    {
+      "name": "Byte Size",
+      "text": "15 minute sessions designed for speakers to give a quickfire view of a particular subject"
+    },
+    {
+      "name": "Hands-on Labs",
+      "text": "2 hours hands-on sessions where you delve into a specific technology or methodology under expert guidance"
+    }
+  ],
+  "tickets": {
+    "tiers": [
+      {
+        "name": "Super Early Birds",
+        "caption": "Our super early bird at an extremely low price for our faithful believers and supporters.",
+        "prefix": "€",
+        "price": "120",
+        "suffix": "+ 24% Vat",
+        "note": "No refund",
+        "features": [
+          "Only 100 tickets available",
+          "Access to both days of the main event (November 20th and 21st, 2026)",
+          "Sponsors Gift Bag",
+          "Coffee, snacks and light lunch on both days",
+          "Named badge"
+        ],
+        "cta": "SOLD OUT",
+        "href": "",
+        "active": false
+      },
+      {
+        "name": "Early Birds",
+        "caption": "Our early bird at a low price for our early adopters",
+        "prefix": "€",
+        "price": "180",
+        "suffix": "+ 24% Vat",
+        "note": "No refund",
+        "features": [
+          "Only 50 tickets available",
+          "Access to both days of the main event (November 20th and 21st, 2026)",
+          "Sponsors Gift Bag",
+          "Coffee, snacks and light lunch on both days",
+          "Named badge"
+        ],
+        "cta": "SOLD OUT",
+        "href": "",
+        "active": false
+      },
+      {
+        "name": "Standard Tickets",
+        "caption": "Our standard ticket price for those who want to wait for the full list of speakers first",
+        "prefix": "€",
+        "price": "240",
+        "suffix": "+ 24% Vat",
+        "note": "No refund",
+        "features": [
+          "Available until November 15th",
+          "Access to both days of the main event (November 20th and 21st, 2025)",
+          "Sponsors Gift Bag",
+          "Coffee, snacks and light lunch on both days",
+          "Named badge",
+          "Group discounts available"
+        ],
+        "cta": "Be Part of the Xth edition",
+        "href": "https://www.eventora.com/en/Events/vdthess-26",
+        "active": true
+      }
+    ]
+  },
+  "sponsors": {
+    "intro": "There’s a limited number of sponsor slots per-package level. Want to know more about supporting Voxxed Days Thessaloniki ? Check out our sponsorship info page.",
+    "groups": [
+      {
+        "name": "Platinum",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "xm",
+            "href": "https://xm.com",
+            "logo": "/images/sponsors/xm.png"
+          }
+        ]
+      },
+      {
+        "name": "Gold",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "netcompany",
+            "href": "https://www.netcompany.com",
+            "logo": "/images/sponsors/netcompany.png"
+          },
+          {
+            "name": "prodyna",
+            "href": "https://www.prodyna.com",
+            "logo": "/images/sponsors/prodyna.png"
+          },
+          {
+            "name": "ey",
+            "href": "https://www.ey.com/en_gr",
+            "logo": "/images/sponsors/ey.png"
+          },
+          {
+            "name": "allwyn-lotterysolutions",
+            "href": "https://allwyn-lotterysolutions.com/",
+            "logo": "/images/sponsors/allwyn-lotterysolutions.png"
+          },
+          {
+            "name": "chubb",
+            "href": "http://www.chubb.com/",
+            "logo": "/images/sponsors/chubb.png"
+          },
+          {
+            "name": "deloitte",
+            "href": "https://www.deloitte.com/gr/en.html",
+            "logo": "/images/sponsors/deloitte.png"
+          },
+          {
+            "name": "pfizer",
+            "href": "https://www.pfizer.com/",
+            "logo": "/images/sponsors/pfizer.png"
+          }
+        ]
+      },
+      {
+        "name": "Silver",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "keyes",
+            "href": "https://www.keyes.eu/en",
+            "logo": "/images/sponsors/keyes.png"
+          },
+          {
+            "name": "gwf-labs",
+            "href": "http://www.gwf-labs.gr/",
+            "logo": "/images/sponsors/gwf-labs.png"
+          },
+          {
+            "name": "agileactors",
+            "href": "https://www.agileactors.com/",
+            "logo": "/images/sponsors/agileactors.png"
+          },
+          {
+            "name": "noris",
+            "href": "https://www.noris.gr",
+            "logo": "/images/sponsors/noris.png"
+          },
+          {
+            "name": "pwc",
+            "href": "https://www.pwc.com/gr/en.html",
+            "logo": "/images/sponsors/pwc.png"
+          },
+          {
+            "name": "orientalexpress",
+            "href": "https://orientalexpress.eu/",
+            "logo": "/images/sponsors/orientalexpress.png"
+          },
+          {
+            "name": "hackthebox",
+            "href": "https://www.hackthebox.com/",
+            "logo": "/images/sponsors/hackthebox.png"
+          },
+          {
+            "name": "vodafone",
+            "href": "https://www.vodafone.gr/en/vodafone-ellados/kariera/eukairies-karieras",
+            "logo": "/images/sponsors/vodafone.png"
+          }
+        ]
+      },
+      {
+        "name": "Bronze Sponsors",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "cadence",
+            "href": "https://www.cadence.com/en_US/home/tools/engineering-simulation.html",
+            "logo": "/images/sponsors/cadence.png"
+          }
+        ]
+      },
+      {
+        "name": "Item Sponsors",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "pwc",
+            "href": "https://www.pwc.com/gr/en.html",
+            "logo": "/images/sponsors/pwc.png"
+          },
+          {
+            "name": "pentasoft",
+            "href": "https://pentasoft.gr/",
+            "logo": "/images/sponsors/pentasoft.png"
+          },
+          {
+            "name": "deloitte",
+            "href": "https://www.deloitte.com/gr/en.html",
+            "logo": "/images/sponsors/deloitte.png"
+          }
+        ]
+      },
+      {
+        "name": "Value-in-Kind",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "telaraki",
+            "href": "https://telaraki.com/",
+            "logo": "/images/sponsors/telaraki.png"
+          },
+          {
+            "name": "pelopac",
+            "href": "https://www.pelopac.gr/",
+            "logo": "/images/sponsors/pelopac.png"
+          },
+          {
+            "name": "guruaromas",
+            "href": "https://www.guruaromas.com/en/",
+            "logo": "/images/sponsors/guruaromas.png"
+          },
+          {
+            "name": "neramakedonias",
+            "href": "https://neramakedonias.gr/",
+            "logo": "/images/sponsors/neramakedonias.png"
+          },
+          {
+            "name": "goodys",
+            "href": "https://www.goodys.com/",
+            "logo": "/images/sponsors/goodys.png"
+          },
+          {
+            "name": "souroti",
+            "href": "https://souroti.gr/en/",
+            "logo": "/images/sponsors/souroti.png"
+          },
+          {
+            "name": "gerani-softdrinks",
+            "href": "https://gerani-softdrinks.gr/",
+            "logo": "/images/sponsors/gerani-softdrinks.png"
+          },
+          {
+            "name": "athenianbrewery",
+            "href": "https://www.athenianbrewery.gr",
+            "logo": "/images/sponsors/athenianbrewery.png"
+          },
+          {
+            "name": "papayiannibros",
+            "href": "http://www.papayiannibros.gr/",
+            "logo": "/images/sponsors/papayiannibros.jpg"
+          },
+          {
+            "name": "chargeme",
+            "href": "https://chargeme.gr/",
+            "logo": "/images/sponsors/chargeme.png"
+          }
+        ]
+      },
+      {
+        "name": "Media Partners",
+        "labels": [
+          "Official Radio Media Partner",
+          "Official Digital Media Partner",
+          "Official Press Media Partner"
+        ],
+        "sponsors": [
+          {
+            "name": "rthess",
+            "href": "https://www.rthess.gr/",
+            "logo": "/images/sponsors/rthess.png"
+          },
+          {
+            "name": "voria",
+            "href": "http://voria.gr/",
+            "logo": "/images/sponsors/voria.png"
+          },
+          {
+            "name": "emakedonia",
+            "href": "https://www.emakedonia.gr/",
+            "logo": "/images/sponsors/emakedonia.png"
+          },
+          {
+            "name": "emakedonia",
+            "href": "https://www.emakedonia.gr/",
+            "logo": "/images/sponsors/emakedonia-2.png"
+          }
+        ]
+      },
+      {
+        "name": "Community Corner",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "shift-happens",
+            "href": "https://www.shift-happens.gr/",
+            "logo": "/images/sponsors/shift-happens.png"
+          },
+          {
+            "name": "thessaloniki-software-testing-and-qa",
+            "href": "https://www.meetup.com/thessaloniki-software-testing-and-qa/",
+            "logo": "/images/sponsors/thessaloniki-software-testing-and-qa.png"
+          },
+          {
+            "name": "practical-ai-thessaloniki-meetup-group",
+            "href": "https://www.meetup.com/practical-ai-thessaloniki-meetup-group/",
+            "logo": "/images/sponsors/practical-ai-thessaloniki-meetup-group.jpg"
+          },
+          {
+            "name": "thessaloniki-not-only-java",
+            "href": "https://www.meetup.com/thessaloniki-not-only-java/",
+            "logo": "/images/sponsors/thessaloniki-not-only-java.jpg"
+          },
+          {
+            "name": "thessaloniki-ux-meetup",
+            "href": "https://www.meetup.com/thessaloniki-ux-meetup/",
+            "logo": "/images/sponsors/thessaloniki-ux-meetup.png"
+          }
+        ]
+      },
+      {
+        "name": "Other",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "cityportal",
+            "href": "http://www.cityportal.gr/",
+            "logo": "/images/sponsors/cityportal.png"
+          },
+          {
+            "name": "blog-wikimedia",
+            "href": "https://blog.wikimedia.gr/about",
+            "logo": "/images/sponsors/blog-wikimedia.png"
+          },
+          {
+            "name": "semifind",
+            "href": "http://www.semifind.gr/",
+            "logo": "/images/sponsors/semifind.png"
+          },
+          {
+            "name": "businesseventscalendar",
+            "href": "http://www.businesseventscalendar.gr/",
+            "logo": "/images/sponsors/businesseventscalendar.png"
+          }
+        ]
+      },
+      {
+        "name": "We Support",
+        "labels": [],
+        "sponsors": [
+          {
+            "name": "hrt-org",
+            "href": "https://hrt.org.gr",
+            "logo": "/images/sponsors/hrt-org.png"
+          },
+          {
+            "name": "joinwelead",
+            "href": "https://www.joinwelead.org/el/",
+            "logo": "/images/sponsors/joinwelead.png"
+          },
+          {
+            "name": "elepap",
+            "href": "https://elepap.gr/en/",
+            "logo": "/images/sponsors/elepap.png"
+          }
+        ]
+      }
+    ]
+  },
+  "venue": {
+    "paragraphs": [
+      "“<strong>Ioannis Vellidis Congress Center</strong>“ spaces can be modified and adapted so as to respond fully to the needs and requirements of any event. Its six fully equipped halls can host up to 2,100 people and are best suited for conferences and high profile international events, while they can also be used for a variety of other events."
+    ],
+    "address": "Leof. Stratou 3, Thessaloniki 546 36",
+    "map": "https://www.google.com/maps/place/Βελλίδειο+Συνεδριακό+Κέντρο/@40.6256652,22.952803,17z/data=!3m1!4b1!4m5!3m4!1s0x14a838fd0ada5eb3:0x24f4ebe7177ed6f9!8m2!3d40.6256611!4d22.9549917",
+    "photo": "/images/venue.jpg"
+  }
+}

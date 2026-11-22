@@ -1,0 +1,205 @@
+{
+  "name": "Voxxed Days Thessaloniki 2026",
+  "tagline": "Connecting Developers",
+  "description": "Voxxed Days Thessaloniki 2026: a conference organized by developers, for developers. 20th and 21st of November, 2026, Ioannis Vellidis Congress Center, Thessaloniki.",
+  "logo": "/images/logo.png",
+  "favicon": "/images/favicon.png",
+  "copyright": "Proudly produced by SoftConf",
+  "event": {
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-21",
+    "countdownTo": "2026-11-20T09:00:00+02:00",
+    "dates": "20th and 21st of November, 2026",
+    "venue": "Ioannis Vellidis Congress Center",
+    "address": "Leof. Stratou 3, Thessaloniki 546 36, Greece",
+    "city": "Thessaloniki",
+    "country": "GR",
+    "tickets": "https://www.eventora.com/en/Events/vdthess-26"
+  },
+  "announcement": null,
+  "hero": {
+    "image": "/images/hero.jpg",
+    "title": "Connecting Developers",
+    "caption": "A conference organized by developers, for developers",
+    "dateline": "20th and 21st of November, 2026 - Ioannis Vellidis Congress Center",
+    "cta": "Buy Tickets",
+    "ctaHref": "/#tickets"
+  },
+  "headerCta": {
+    "label": "Buy Tickets",
+    "href": "/#tickets"
+  },
+  "contact": {
+    "text": "thessaloniki at voxxeddays dot com",
+    "form": "https://us14.list-manage.com/contact-form?u=36c6167dcabc3a02a684f95e2&form_id=20337a1ec324f9d83e4cc19816d893b2"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/#about"
+    },
+    {
+      "label": "Job Wall",
+      "href": "https://rolelens.ai/wall"
+    },
+    {
+      "label": "Talks",
+      "href": "https://m.devoxx.com/events/vdthess26/schedule"
+    },
+    {
+      "label": "Speakers",
+      "href": "https://m.devoxx.com/events/vdthess26/speakers"
+    },
+    {
+      "label": "Tickets",
+      "href": "/#tickets"
+    },
+    {
+      "label": "Sponsors",
+      "href": "/#sponsors"
+    },
+    {
+      "label": "Venue",
+      "href": "/#venue"
+    },
+    {
+      "label": "Team",
+      "href": "/team/"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq/"
+    }
+  ],
+  "connect": [
+    {
+      "label": "Mailing List",
+      "cta": "Subscribe",
+      "href": "http://eepurl.com/hXlPAL"
+    },
+    {
+      "label": "Viber",
+      "cta": "Join the group",
+      "href": "https://invite.viber.com/?g2=AQBFaR6XMhxHxEuIteLtA02Wy0vAYGopIwPovw4AePV9Lnlt0NbkBHnkXPlH4%2Fdw"
+    },
+    {
+      "label": "Contact us",
+      "cta": "Contact us",
+      "href": "https://us14.list-manage.com/contact-form?u=36c6167dcabc3a02a684f95e2&form_id=20337a1ec324f9d83e4cc19816d893b2"
+    }
+  ],
+  "footer": [
+    {
+      "title": "Event",
+      "links": [
+        {
+          "label": "About",
+          "href": "/#about"
+        },
+        {
+          "label": "Tracks",
+          "href": "/#tracks"
+        },
+        {
+          "label": "Tickets",
+          "href": "/#tickets"
+        },
+        {
+          "label": "Sponsors",
+          "href": "/#sponsors"
+        },
+        {
+          "label": "Venue",
+          "href": "/#venue"
+        },
+        {
+          "label": "Team",
+          "href": "/team/"
+        }
+      ]
+    },
+    {
+      "title": "Schedule",
+      "links": [
+        {
+          "label": "Talks",
+          "href": "https://m.devoxx.com/events/vdthess26/schedule"
+        },
+        {
+          "label": "Speakers",
+          "href": "https://m.devoxx.com/events/vdthess26/speakers"
+        },
+        {
+          "label": "Job Wall",
+          "href": "https://rolelens.ai/wall"
+        }
+      ]
+    },
+    {
+      "title": "Useful Info",
+      "links": [
+        {
+          "label": "Press Kit",
+          "href": "/press-kit/"
+        },
+        {
+          "label": "CoC",
+          "href": "/code-of-conduct/"
+        },
+        {
+          "label": "Terms of Participation",
+          "href": "/terms-of-participation/"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy-policy/"
+        },
+        {
+          "label": "FAQ",
+          "href": "/faq/"
+        },
+        {
+          "label": "Sponsorships",
+          "href": "/sponsorships/"
+        }
+      ]
+    },
+    {
+      "title": "Connect",
+      "links": [
+        {
+          "label": "Viber",
+          "href": "https://invite.viber.com/?g2=AQBFaR6XMhxHxEuIteLtA02Wy0vAYGopIwPovw4AePV9Lnlt0NbkBHnkXPlH4%2Fdw"
+        },
+        {
+          "label": "Mailing List",
+          "href": "http://eepurl.com/hXlPAL"
+        },
+        {
+          "label": "Contact us",
+          "href": "https://us14.list-manage.com/contact-form?u=36c6167dcabc3a02a684f95e2&form_id=20337a1ec324f9d83e4cc19816d893b2"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/VoxxedThessaloniki/"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/company/voxxed-days-thessaloniki/"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com/voxxed_thess"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/voxxedthessaloniki/"
+        }
+      ]
+    }
+  ]
+}

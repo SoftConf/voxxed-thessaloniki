@@ -1,0 +1,240 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import site from '../data/site.json';
+import home from '../data/home.json';
+import committee from '../data/committee.json';
+import { url } from '../lib.js';
+
+const e = site.event;
+// The countdown only shows while the event is still ahead.
+const upcoming = new Date(e.countdownTo) > new Date();
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: site.name,
+  description: site.description,
+  startDate: e.startDate,
+  endDate: e.endDate,
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: e.venue, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: e.country } },
+  organizer: { '@type': 'Organization', name: 'SoftConf' },
+  image: new URL(url(site.hero.image), Astro.site),
+};
+const pad = (n) => String(n + 1).padStart(2, '0');
+// Media partner labels are paired with logos in order; the last label takes the rest.
+const labelFor = (g, i) => (g.labels.length ? g.labels[Math.min(i, g.labels.length - 1)] : '');
+---
+<Base current="Home">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <img class="bg" src={url(site.hero.image)} alt="" />
+    <div class="hero-inner">
+      <div class="container">
+        <img class="hero-logo" src={url(site.logo)} alt="Voxxed Days Thessaloniki" width="700" height="156" />
+        <h1>{site.hero.title}</h1>
+        <p class="hero-pitch">{site.hero.caption}</p>
+        <p class="hero-dateline">{site.hero.dateline}</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href={url(site.hero.ctaHref)}>{site.hero.cta}</a>
+        </div>
+        {upcoming && (
+          <div class="countdown" data-countdown={e.countdownTo}>
+            <div class="countdown-text"><strong>The conference will start in</strong></div>
+            <div class="countdown-units" role="timer" aria-live="off">
+              <div><b data-unit="days">–</b><span>Days</span></div>
+              <div><b data-unit="hours">–</b><span>Hours</span></div>
+              <div><b data-unit="minutes">–</b><span>Min</span></div>
+              <div><b data-unit="seconds">–</b><span>Sec</span></div>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact and venue strip -->
+  <section class="info-strip">
+    <div class="container">
+      <div>
+        <h2>Contact Info</h2>
+        <p>{site.contact.text}</p>
+      </div>
+      <div>
+        <h2>Venue</h2>
+        <p>{e.venue}<br />{e.address}<br /><a href={home.venue.map} target="_blank" rel="noopener">Check it on Google Maps</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container split">
+      <img class="split-photo" src={url(home.about.photo)} alt="" loading="lazy" />
+      <div>
+        <SectionTitle caption={home.about.headline} title={home.about.title} />
+        {home.about.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Tracks -->
+  <section class="section section-grey" id="tracks">
+    <div class="container">
+      <SectionTitle title="Tracks" />
+      <ul class="card-grid">
+        {home.tracks.map((t, i) => (
+          <li class="card track">
+            <div class="track-head">
+              <img src={url(t.image)} alt={t.name} width="120" height="120" loading="lazy" />
+              <span class="track-no">{pad(i)}</span>
+            </div>
+            <h3>{t.name}</h3>
+            <p>{t.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- What's on -->
+  <section class="section" id="whatson">
+    <div class="container">
+      <SectionTitle title="What's on" />
+      <ul class="card-grid card-grid-4">
+        {home.sessions.map((s) => (
+          <li class="card">
+            <h3>{s.name}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Tickets -->
+  <section class="section section-light" id="tickets">
+    <div class="container">
+      <SectionTitle title="Tickets" />
+      <ul class="tiers">
+        {home.tickets.tiers.map((t) => (
+          <li class:list={['tier', t.active ? 'is-on-sale' : 'is-sold-out']}>
+            <div class="tier-head">
+              <h3>{t.name}</h3>
+              <p>{t.caption}</p>
+            </div>
+            <div class="tier-body">
+              <p class="tier-price"><span>{t.prefix}</span> <b>{t.price}</b> <span>{t.suffix}</span></p>
+              <p class="tier-note">{t.note}</p>
+              <ul class="checks">
+                {t.features.map((f) => <li>{f}</li>)}
+              </ul>
+              {t.href
+                ? <a class="btn btn-gold btn-block" href={t.href} target="_blank" rel="noopener">{t.cta}</a>
+                : <span class="btn btn-disabled btn-block" aria-disabled="true">{t.cta}</span>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Sponsors -->
+  <section class="section" id="sponsors">
+    <div class="container">
+      <SectionTitle title="Sponsors" />
+      <div class="row-between">
+        <p>There’s a limited number of sponsor slots per-package level. Want to know more about supporting Voxxed Days Thessaloniki ? Check out our <a href={url('/sponsorships/')}>sponsorship info page.</a></p>
+        <a class="btn btn-line" href={url('/sponsorships/')}>Sponsorships</a>
+      </div>
+      {home.sponsors.groups.map((g, gi) => (
+        <div class:list={['sponsor-tier', `tier-${gi < 4 ? gi : 4}`]}>
+          <h3>{g.name}</h3>
+          <ul class="sponsor-logos">
+            {g.sponsors.map((s, i) => (
+              <li>
+                {labelFor(g, i) && <span class="caption">{labelFor(g, i)}</span>}
+                <a href={s.href} target="_blank" rel="noopener"><img src={url(s.logo)} alt={s.name} loading="lazy" /></a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Venue -->
+  <section class="section section-grey" id="venue">
+    <div class="container">
+      <SectionTitle title="Venue" />
+      <div class="venue">
+        <div>
+          {home.venue.paragraphs.map((p) => <p set:html={p} />)}
+          <p>Address : {home.venue.address}</p>
+          <p><a class="btn btn-line" href={home.venue.map} target="_blank" rel="noopener">Check it on Google Maps</a></p>
+        </div>
+        <img class="venue-photo" src={url(home.venue.photo)} alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Program committee -->
+  <section class="section" id="committee">
+    <div class="container">
+      <SectionTitle title="Program Committee" />
+      <ul class="people">
+        {committee.map((m) => (
+          <li>
+            <a href={url('/team/')}>
+              <img src={url(m.photo)} alt="" width="118" height="118" loading="lazy" />
+              <strong>{m.name}</strong>
+              <span class="caption">{m.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="center"><a class="btn btn-line" href={url('/team/')}>Read their bios</a></p>
+    </div>
+  </section>
+
+  <!-- Connect -->
+  <section class="section section-photo" id="connect">
+    <img class="bg" src={url(site.hero.image)} alt="" loading="lazy" />
+    <div class="container">
+      <SectionTitle title="Connect" light />
+      <ul class="closing-cards">
+        {site.connect.map((c) => (
+          <li>
+            <h3>{c.label}</h3>
+            <a class="btn btn-gold" href={c.href} target="_blank" rel="noopener">{c.cta}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {upcoming && (
+    <script is:inline>
+      (function () {
+        var el = document.querySelector('[data-countdown]');
+        if (!el) return;
+        var target = new Date(el.getAttribute('data-countdown')).getTime();
+        var units = {};
+        el.querySelectorAll('[data-unit]').forEach(function (n) { units[n.getAttribute('data-unit')] = n; });
+        function two(n) { return n < 10 ? '0' + n : String(n); }
+        function tick() {
+          var s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+          units.days.textContent = Math.floor(s / 86400);
+          units.hours.textContent = two(Math.floor((s % 86400) / 3600));
+          units.minutes.textContent = two(Math.floor((s % 3600) / 60));
+          units.seconds.textContent = two(s % 60);
+          if (s === 0) { el.hidden = true; clearInterval(timer); }
+        }
+        var timer = setInterval(tick, 1000);
+        tick();
+      })();
+    </script>
+  )}
+</Base>

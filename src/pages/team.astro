@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import committee from '../data/committee.json';
+import { url } from '../lib.js';
+---
+<Base title="Program Committee" current="Team" description="The Voxxed Days Thessaloniki program committee.">
+  <section class="section section-grey">
+    <div class="container">
+      <SectionTitle title="Program Committee" level="h1" />
+      <ul class="bios">
+        {committee.map((m) => (
+          <li class="card bio">
+            <img src={url(m.photo)} alt="" width="110" height="110" loading="lazy" />
+            <div>
+              <h2>{m.name}</h2>
+              <p class="caption">{m.title}</p>
+              <div class="bio-text" set:html={m.bio} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

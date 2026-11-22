@@ -1,0 +1,126 @@
+/* Dark theme: navy page, slate panels, blue-to-mint accent, and three light
+   highlights (stats cards, the Important dates band, the closing cards).
+   Loaded after global.css. Remove the import in Base.astro to go back to the
+   light theme. */
+
+:root { --page: #0b1020; --panel: #141b30; --edge: #27314f; --text: #eef2f8; --soft: #aab4c8; }
+
+body { background: var(--page); color: var(--text); }
+a { color: var(--gold); }
+a:hover { color: #8fe9d6; }
+.caption, .muted { color: var(--soft); }
+
+.site-header { background: var(--page); border-bottom: 1px solid var(--edge); }
+.section-grey { background: #0f1528; }
+.section-dark { background: var(--page); }
+.section-title h1, .section-title h2 { color: #fff; }
+
+.btn-dark, .btn-line { background: transparent; border-color: var(--text); color: #fff; }
+.btn-dark:hover, .btn-line:hover { background: #fff; border-color: #fff; color: var(--ink); }
+
+.card, .card-grey { background: var(--panel); border-color: var(--edge); }
+.card h3 { color: #fff; }
+.card p { color: var(--soft); }
+.tag { background: var(--gold); color: var(--ink); }
+.track-no { color: var(--gold); }
+.track-head img { width: 120px; height: 120px; object-fit: contain; background: #fff; border-radius: 8px; }
+
+.timeline li { border-top-color: #6b6860; }
+.timeline li::before { background: var(--page); border-color: var(--text); }
+.timeline li.done::before { background: var(--gold); border-color: var(--gold); }
+.timeline span { color: var(--soft); }
+
+.benefits p, .trio p { color: var(--soft); }
+
+.tier { border: 1px solid var(--edge); }
+.tier-head { background: #1a2340; color: #fff; }
+.tier.is-on-sale .tier-head { background: linear-gradient(var(--gold), var(--gold-soft)); }
+
+.people a { color: #fff; }
+.people a:hover strong { color: var(--gold); }
+.bio .bio-text p { color: #dedad2; }
+
+.venue-map { background: var(--panel); filter: invert(0.92) hue-rotate(180deg) saturate(0.7); }
+
+.prose hr { border-top-color: var(--edge); }
+.prose img { padding: 20px; background: #fff; }
+.pills li { border-color: var(--text); }
+.callout { background: var(--panel); }
+.site-footer { background: #060913; border-top: 1px solid var(--edge); }
+
+/* ---------- Light highlights ---------- */
+
+.stats li { color: var(--ink); box-shadow: 0 6px 22px rgba(0, 0, 0, 0.4); }
+.stats span { color: var(--muted); }
+
+.section-light { background: var(--grey); color: var(--ink); }
+.section-light .section-title h1, .section-light .section-title h2 { color: var(--ink); }
+.section-light .caption, .section-light .timeline span { color: var(--muted); }
+.section-light .timeline li { border-top-color: #8d8a83; }
+.section-light .timeline li.done { border-top-color: var(--gold-soft); }
+.section-light .timeline li::before { background: #fff; border-color: var(--ink); }
+.section-light .timeline li.done::before { background: var(--gold); border-color: var(--ink); }
+
+.closing-cards .btn-dark { background: var(--ink); border-color: var(--ink); color: #fff; }
+.closing-cards .btn-dark:hover { background: #24332e; border-color: #24332e; color: #fff; }
+
+/* ---------- Voxxed Days Thessaloniki ---------- */
+
+.btn, .site-nav a, .site-footer h2 { font-family: var(--head); }
+.section-title { border-bottom: 0; padding-bottom: 0; }
+.section-title::after { content: ''; display: block; width: 150px; height: 3px; margin-top: 18px; background: linear-gradient(90deg, var(--gold), var(--gold-soft)); }
+.section-title .caption { font-style: normal; font-weight: 600; letter-spacing: 1.5px; color: var(--gold); }
+.section-light .section-title .caption { color: var(--link); }
+
+.hero-inner { padding: 72px 0 96px; background: linear-gradient(90deg, rgba(11, 16, 32, 0.94) 0%, rgba(11, 16, 32, 0.82) 55%, rgba(11, 16, 32, 0.45) 100%); }
+.hero-logo { display: block; width: min(560px, 100%); height: auto; margin-bottom: 34px; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); margin-bottom: 10px; }
+.hero-pitch { margin-bottom: 8px; }
+.hero-dateline { margin-bottom: 30px; font-size: 20px; font-weight: 600; color: var(--gold-soft); }
+.hero .btn-row { margin-bottom: 0; }
+.hero .countdown { margin-top: 40px; }
+
+.info-strip { padding: 34px 0; background: linear-gradient(90deg, #17508a, #1f7f86); color: #fff; }
+.info-strip .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 48px; }
+.info-strip h2 { margin-bottom: 6px; font-size: 16px; letter-spacing: 1.5px; text-transform: uppercase; }
+.info-strip p { margin: 0; }
+.info-strip a { color: #fff; }
+
+.card-grid-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.card-grid-4 .card h3 { margin-top: 0; }
+.track-no { color: var(--gold); }
+
+.section-light .tier { border: 0; }
+.tier.is-on-sale { outline: 3px solid var(--gold); }
+.tier-note { margin: 0; text-align: center; color: var(--soft); }
+.tier.is-on-sale .tier-head { color: var(--ink); }
+
+.sponsor-tier h3 { margin-bottom: 20px; font-size: 22px; letter-spacing: 1px; text-transform: uppercase; }
+.sponsor-logos { gap: 18px; }
+.sponsor-logos li { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.sponsor-logos a { display: flex; align-items: center; justify-content: center; width: 170px; height: 96px; padding: 16px 20px; background: #fff; border-radius: 6px; }
+.sponsor-logos img { width: 100%; height: 100%; object-fit: contain; }
+/* Sponsor tiers: each level is clearly smaller than the one above it */
+.tier-0 .sponsor-logos a { width: 480px; height: 240px; padding: 44px 60px; }
+.tier-1 .sponsor-logos a { width: 340px; height: 180px; padding: 28px 44px; }
+.tier-2 .sponsor-logos a { width: 240px; height: 128px; padding: 26px 32px; }
+.tier-3 .sponsor-logos a { width: 170px; height: 96px; padding: 20px 24px; }
+.sponsor-logos .caption { font-size: 13px; }
+
+.venue-photo { display: block; width: 100%; height: 100%; min-height: 280px; object-fit: cover; }
+.closing-cards { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.closing-cards li { text-align: center; }
+.closing-cards h3 { margin-bottom: 18px; }
+.callout.prose { max-width: 820px; text-align: left; }
+.callout.prose h3 { margin-top: 0; }
+.gallery { margin-top: 40px; }
+
+@media (max-width: 767px) {
+  .site-logo img { width: 170px; }
+  .sponsor-logos a, .tier-3 .sponsor-logos a { width: 130px; height: 76px; padding: 12px 14px; }
+  .tier-0 .sponsor-logos a { width: 320px; height: 170px; padding: 32px 42px; }
+  .tier-1 .sponsor-logos a { width: 240px; height: 130px; padding: 26px 32px; }
+  .tier-2 .sponsor-logos a { width: 165px; height: 92px; padding: 18px 22px; }
+}
+.site-nav a { padding: 0 10px; }
+.header-cta { white-space: nowrap; }
